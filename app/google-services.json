@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679377948993",
+    "project_id": "exp71-286db",
+    "storage_bucket": "exp71-286db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679377948993:android:7e3ff9ca11846c46b2d1c0",
+        "android_client_info": {
+          "package_name": "com.cabs.exp71"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAbVhRs0VTeq0l9BVoA9-oT5VpygFIk7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
